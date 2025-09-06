@@ -26,7 +26,6 @@ This is a **frontend-only clone of Amazon’s website**, created for learning an
 ## 📂 Project Structure
 
 amazon-clone-frontend/<br>
-│
 ├── index.html # Main homepage <br>
 ├── style.css # Styling for layout and components <br>
 ├── /images # Image assets (logo, products, banners) <br>
@@ -47,7 +46,9 @@ amazon-clone-frontend/<br>
   Just open index.html with Live Server (VS Code extension) or in any web browser.
 
 ## 📸 Screenshots
- amazon(screenshot).png
+## 📸 Screenshot
+![Amazon Clone Screenshot](amazon(screenshot).png)
+
 
 ## 🤝 Contributing
 
