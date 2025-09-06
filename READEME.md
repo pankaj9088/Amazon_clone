@@ -25,7 +25,7 @@ This is a **frontend-only clone of Amazon’s website**, created for learning an
 
 ## 📂 Project Structure
 
-amazon-clone-frontend/
+amazon-clone-frontend/<br>
 │
 ├── index.html # Main homepage <br>
 ├── style.css # Styling for layout and components <br>
