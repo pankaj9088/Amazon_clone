@@ -23,15 +23,16 @@
             </div>
 
             <div class="nav-search">
-                <select class="search-select">
-                <option>All</option>
-                </select>
-                <input placeholder="Search Amazon" class="search-input">
+              <select class="search-select">
+              <option>All</option>
+              </select>
+               <input placeholder="Search Amazon" class="search-input">
                 <div class="search-icon">
                   <i class="fa-solid fa-magnifying-glass"></i>
                 </div>
+                  <ul id="search-suggestions"></ul>
             </div>
-
+            
             <div class="nav-sign in border">
                <p><span>Hello, sign in</span></p>
                <p class="nav-sec">Account & Lists</p>
@@ -43,9 +44,10 @@
             </div>
 
             <div class="nav-cart border">
-               <i class="fa-solid fa-cart-shopping"></i>
-              cart
-           </div>   
+                <a href="cart.html" style="color:white; text-decoration:none;">
+                   <i class="fa-solid fa-cart-shopping"></i> cart
+                </a>
+          </div>
         </div> 
 
         <div class="panel">
@@ -78,6 +80,13 @@
              <h2>Clothes</h2>
             <div class="box-img" style="background-image: url('box1_image.jpg')"></div>
            <p>See more</p>
+           <button class="add-to-cart"
+              data-name="Clothes"
+              data-price="999"
+              data-img="box1_image.jpg">
+               Add to Cart
+           </button>
+
             
            </div>
         </div>
@@ -86,6 +95,12 @@
              <h2>Get your game on</h2>
             <div class="box-img" style="background-image: url('box1.jpg')"></div>
            <p>Shop Gaming</p>
+            <button class="add-to-cart"
+              data-name="shop Gaming"
+              data-price="999"
+              data-img="box1.jpg">
+               Add to Cart
+           </button>
             
            </div>
         </div>
@@ -94,6 +109,12 @@
              <h2>Health & Personal Care</h2>
             <div class="box-img" style="background-image: url('box2_image.jpg')"></div>
            <p>See more</p>
+            <button class="add-to-cart"
+              data-name="Health & Personal Care"
+              data-price="999"
+              data-img="box2_image.jpg">
+               Add to Cart
+           </button>
             
            </div>
         </div>
@@ -102,6 +123,12 @@
               <h2>Furnitures</h2>
               <div class="box-img" style="background-image: url('box3_image.jpg')"></div>
               <p>See more</p>
+               <button class="add-to-cart"
+              data-name="Furnitures"
+              data-price="999"
+              data-img="box3_image.jpg">
+               Add to Cart
+           </button>
             </div>
         </div>
     </div>
@@ -111,6 +138,12 @@
              <h2>Electronics</h2>
              <div class="box-img" style="background-image: url('box4_image.jpg')"></div>
              <p>See more</p>
+              <button class="add-to-cart"
+              data-name="Electronics"
+              data-price="999"
+              data-img="box4_image.jpg">
+               Add to Cart
+           </button>
             
             </div>
         </div>
@@ -119,6 +152,12 @@
              <h2>Beauty Pics</h2>
              <div class="box-img" style="background-image: url('box5_image.jpg')"></div>
               <p>See more</p>
+               <button class="add-to-cart"
+              data-name="Beauty Pics"
+              data-price="999"
+              data-img="box5_image.jpg">
+               Add to Cart
+           </button>
             </div>
         </div>
         <div class="box1 box">
@@ -126,6 +165,12 @@
              <h2>Pet Care</h2>
               <div class="box-img" style="background-image: url('box6_image.jpg')"></div>
               <p>See more</p>
+               <button class="add-to-cart"
+              data-name="Pet Care"
+              data-price="999"
+              data-img="box6_image.jpg">
+               Add to Cart
+           </button>
             
             </div>
         </div>
@@ -134,6 +179,12 @@
              <h2>New Arrival in Toys</h2>
             <div class="box-img" style="background-image: url('box7_image.jpg')"></div>
              <p>See more</p>
+              <button class="add-to-cart"
+              data-name="New Arrival in Toys"
+              data-price="999"
+              data-img="box7_image.jpg">
+               Add to Cart
+           </button>
             </div>
         </div>
     </div>
@@ -289,6 +340,29 @@
        <div class="signin-btn"><a href="https://www.amazon.com/ap/signin?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fref%3Drhf_sign_in&openid.assoc_handle=usflex&openid.pape.max_auth_age=0">Sign in</a></div>
        <div class="new-customer">New customer? <a>Start here.</a> </div>
     </div>
+
+<!-- SIDE CART PANEL -->
+
+<div id="added-popup">Added to Cart</div>
+<div id="side-cart">
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <span class="close-cart">&times;</span>
+    </div>
+
+    <div id="side-cart-items"></div>
+
+    <div class="cart-footer">
+        <h3>Total: ₹<span id="side-cart-total">0</span></h3>
+        <button class="checkout-btn">Proceed to Buy</button>
+    </div>
+</div>
+
+<!-- BACKDROP -->
+<div id="cart-overlay"></div>
+
+<script src="script.js"></script>
+
 </body>
 
 <footer>
